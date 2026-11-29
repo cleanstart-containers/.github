@@ -2,7 +2,7 @@
 
 ## Image Version
 
-*Last updated: 2026-11-28*
+*Last updated: 2026-11-29*
 
 [View Vulnerability Scan Report](https://github.com/cleanstart-containers/.github/blob/main/profile/VULNERABILITY_SCAN.md)
 
@@ -99,7 +99,7 @@
 | 88 | `step-cli` | `0.31.0` | 2026-10-04 | `0.30.6` |
 | 89 | `step-issuer` | `0.12.0` | 2026-07-04 | `0.11.0` |
 | 90 | `stunnel` | `5.82` | 2026-09-23 | `5.80` |
-| 91 | `temurin` | `27.0.1.0.2` | 2026-11-27 | `26.0.2` |
+| 91 | `temurin` | `27.0.1.1` | 2026-11-29 | `27.0.1.0.2` |
 | 92 | `thanos` | `0.42.4` | 2026-08-19 | `0.42.3` |
 | 93 | `tigera-operator` | `1.42.5` | 2026-09-02 | `1.42.4` |
 | 94 | `tomcat` | `11.0.29` | 2026-11-13 | `11.0.27` |
