@@ -2,7 +2,7 @@
 
 ## Image Version
 
-*Last updated: 2026-12-05*
+*Last updated: 2026-12-06*
 
 [View Vulnerability Scan Report](https://github.com/cleanstart-containers/.github/blob/main/profile/VULNERABILITY_SCAN.md)
 
