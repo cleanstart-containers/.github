@@ -2,7 +2,7 @@
 
 ## Image Version
 
-*Last updated: 2026-12-15*
+*Last updated: 2026-12-16*
 
 [View Vulnerability Scan Report](https://github.com/cleanstart-containers/.github/blob/main/profile/VULNERABILITY_SCAN.md)
 
@@ -56,7 +56,7 @@
 | 45 | `kube-proxy` | `1.37.4` | 2026-12-15 | `1.37.3` |
 | 46 | `kube-state-metrics` | `2.20.0` | 2026-08-20 | `2.19.1` |
 | 47 | `kube-vip` | `1.2.4` | 2026-10-04 | `1.2.1` |
-| 48 | `kubectl` | `1.37.3` | 2026-12-01 | `1.37.2` |
+| 48 | `kubectl` | `1.37.4` | 2026-12-16 | `1.37.3` |
 | 49 | `kyverno-background-controller` | `1.20.0` | 2026-11-18 | `1.19.2` |
 | 50 | `kyverno-kyvernopre` | `1.20.0` | 2026-11-18 | `1.19.2` |
 | 51 | `logstash-exporter` | `1.9.1` | 2026-03-09 | `N/A` |
@@ -112,5 +112,5 @@
 | 101 | `velero-plugin-for-csi` | `0.7.1` | 2026-03-09 | `N/A` |
 | 102 | `wait-for-it` | `0.20200823` | 2026-04-23 | `N/A` |
 | 103 | `wave` | `0.12.0` | 2026-09-22 | `0.11.0` |
-| 104 | `zookeeper` | `3.9.7` | 2026-11-06 | `3.9.6` |
+| 104 | `zookeeper` | `3.10.0` | 2026-12-16 | `3.9.7` |
 
