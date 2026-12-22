@@ -2,7 +2,7 @@
 
 ## Image Version
 
-*Last updated: 2026-12-21*
+*Last updated: 2026-12-22*
 
 [View Vulnerability Scan Report](https://github.com/cleanstart-containers/.github/blob/main/profile/VULNERABILITY_SCAN.md)
 
@@ -93,7 +93,7 @@
 | 82 | `rust` | `1.100.1` | 2026-12-03 | `1.100.0` |
 | 83 | `sealed-secrets-controller` | `0.40.0` | 2026-09-21 | `0.39.1` |
 | 84 | `solr` | `10.1.0` | 2026-11-01 | `10.0.0` |
-| 85 | `spring-boot` | `4.2.0` | 2026-11-27 | `4.1.2` |
+| 85 | `spring-boot` | `4.2.1` | 2026-12-22 | `4.2.0` |
 | 86 | `sqlite3` | `3.54.0` | 2026-10-18 | `3.53.4` |
 | 87 | `stakater-reloader` | `1.4.25` | 2026-11-25 | `1.4.24` |
 | 88 | `step-cli` | `0.31.0` | 2026-10-04 | `0.30.6` |
