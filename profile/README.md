@@ -2,7 +2,7 @@
 
 ## Image Version
 
-*Last updated: 2026-12-22*
+*Last updated: 2026-12-23*
 
 [View Vulnerability Scan Report](https://github.com/cleanstart-containers/.github/blob/main/profile/VULNERABILITY_SCAN.md)
 
@@ -18,11 +18,11 @@
 | 7 | `bash` | `5.2.26` | 2026-08-19 | `N/A` |
 | 8 | `busybox` | `1.38.0` | 2026-08-09 | `1.37.0` |
 | 9 | `cadvisor` | `0.60.6` | 2026-09-24 | `0.60.5` |
-| 10 | `cert-manager-acmesolver` | `1.21.3` | 2026-10-27 | `1.21.1` |
-| 11 | `cert-manager-cainjector` | `1.21.3` | 2026-10-28 | `1.21.1` |
+| 10 | `cert-manager-acmesolver` | `1.22.0` | 2026-12-23 | `1.21.3` |
+| 11 | `cert-manager-cainjector` | `1.22.0` | 2026-12-23 | `1.21.3` |
 | 12 | `cert-manager-controller` | `1.21.3` | 2026-10-28 | `1.21.1` |
 | 13 | `cert-manager-startupapicheck` | `1.21.3` | 2026-10-28 | `1.21.1` |
-| 14 | `cert-manager-webhook` | `1.21.3` | 2026-10-27 | `1.21.1` |
+| 14 | `cert-manager-webhook` | `1.22.0` | 2026-12-23 | `1.21.3` |
 | 15 | `cloudnative-pg` | `1.30.0` | 2026-07-01 | `1.29.1` |
 | 16 | `configmap-reload` | `0.15.0` | 2026-03-25 | `N/A` |
 | 17 | `consul` | `2.0.4` | 2026-09-16 | `2.0.3` |
@@ -49,7 +49,7 @@
 | 38 | `helm-operator` | `1.42.3` | 2026-07-07 | `1.42.2` |
 | 39 | `jdk` | `27.0.1.1_p4` | 2026-11-27 | `26.0.2.1_p1` |
 | 40 | `jre` | `27.0.1.1_p4` | 2026-11-27 | `26.0.2.1_p1` |
-| 41 | `k8s-sidecar` | `2.15.0` | 2026-12-19 | `2.14.3` |
+| 41 | `k8s-sidecar` | `2.18.0` | 2026-12-23 | `2.15.0` |
 | 42 | `kafka` | `4.4.0` | 2026-10-29 | `4.3.1` |
 | 43 | `keycloak` | `26.8.3` | 2026-12-18 | `26.8.2` |
 | 44 | `kong` | `3.9.5` | 2026-11-28 | `3.9.4` |
