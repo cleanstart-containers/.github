@@ -2,7 +2,7 @@
 
 ## Image Version
 
-*Last updated: 2026-12-23*
+*Last updated: 2026-12-24*
 
 [View Vulnerability Scan Report](https://github.com/cleanstart-containers/.github/blob/main/profile/VULNERABILITY_SCAN.md)
 
@@ -10,7 +10,7 @@
 | # | Image Name | Current Version | Upgraded On | Previous Version |
 |---|------------|----------------|-------------|-----------------|
 | 1 | `apko` | `1.2.15` | 2026-06-06 | `1.2.13` |
-| 2 | `argo-workflow-exec` | `4.1.7` | 2026-11-27 | `4.1.6` |
+| 2 | `argo-workflow-exec` | `4.1.8` | 2026-12-24 | `4.1.7` |
 | 3 | `argocd-extension-installer` | `1.1.0` | 2026-10-05 | `1.0.1` |
 | 4 | `aspnet-runtime` | `11.0.101` | 2026-12-15 | `11.0.100` |
 | 5 | `aws-cli` | `2.38.1` | 2026-10-16 | `2.38.0` |
@@ -20,8 +20,8 @@
 | 9 | `cadvisor` | `0.60.6` | 2026-09-24 | `0.60.5` |
 | 10 | `cert-manager-acmesolver` | `1.22.0` | 2026-12-23 | `1.21.3` |
 | 11 | `cert-manager-cainjector` | `1.22.0` | 2026-12-23 | `1.21.3` |
-| 12 | `cert-manager-controller` | `1.21.3` | 2026-10-28 | `1.21.1` |
-| 13 | `cert-manager-startupapicheck` | `1.21.3` | 2026-10-28 | `1.21.1` |
+| 12 | `cert-manager-controller` | `1.22.0` | 2026-12-24 | `1.21.3` |
+| 13 | `cert-manager-startupapicheck` | `1.22.0` | 2026-12-24 | `1.21.3` |
 | 14 | `cert-manager-webhook` | `1.22.0` | 2026-12-23 | `1.21.3` |
 | 15 | `cloudnative-pg` | `1.30.0` | 2026-07-01 | `1.29.1` |
 | 16 | `configmap-reload` | `0.15.0` | 2026-03-25 | `N/A` |
@@ -51,7 +51,7 @@
 | 40 | `jre` | `27.0.1.1_p4` | 2026-11-27 | `26.0.2.1_p1` |
 | 41 | `k8s-sidecar` | `2.18.0` | 2026-12-23 | `2.15.0` |
 | 42 | `kafka` | `4.4.0` | 2026-10-29 | `4.3.1` |
-| 43 | `keycloak` | `26.8.3` | 2026-12-18 | `26.8.2` |
+| 43 | `keycloak` | `26.8.4` | 2026-12-24 | `26.8.3` |
 | 44 | `kong` | `3.9.5` | 2026-11-28 | `3.9.4` |
 | 45 | `kube-proxy` | `1.38.0` | 2026-12-18 | `1.37.4` |
 | 46 | `kube-state-metrics` | `2.21.0` | 2026-12-17 | `2.20.0` |
